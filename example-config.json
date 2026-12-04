@@ -1,0 +1,22 @@
+{
+  "environments": {
+    "production": {
+      "new-checkout": {
+        "enabled": true,
+        "salt": "checkout-v1",
+        "rolloutBasisPoints": 1500,
+        "overrides": { "qa-user": true, "support-test": false },
+        "rules": [
+          { "attribute": "plan", "equals": "internal", "enabled": true }
+        ]
+      }
+    },
+    "staging": {
+      "new-checkout": {
+        "enabled": true,
+        "salt": "checkout-v1",
+        "rolloutBasisPoints": 10000
+      }
+    }
+  }
+}
