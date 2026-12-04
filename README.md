@@ -1,6 +1,10 @@
 # Feature Rollout Engine
 
+[![CI](https://github.com/martwe312/feature-rollout-engine/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/martwe312/feature-rollout-engine/actions/workflows/ci.yml)
+
 A TypeScript library and CLI for releasing a feature to a stable percentage of users. Each evaluation returns a decision and the reason for it.
+
+[Evaluation engine](engine.ts) · [Example flag configuration](example-config.json) · [Tests](test/engine.test.mjs)
 
 ## Run locally
 
